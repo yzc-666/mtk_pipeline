@@ -1,0 +1,57 @@
+{
+  "input_shapes": {
+    "collar": {
+      "rows": 482,
+      "cols": 32
+    },
+    "survey": {
+      "rows": 1536,
+      "cols": 17
+    },
+    "assay": {
+      "rows": 59100,
+      "cols": 117
+    },
+    "lithology": {
+      "rows": 7903,
+      "cols": 8
+    }
+  },
+  "trace_shape": {
+    "rows": 79823,
+    "cols": 5
+  },
+  "final_shape": {
+    "rows": 57427,
+    "cols": 9
+  },
+  "validation": {
+    "missing_hole_refs": {
+      "survey": 0,
+      "assay": 0,
+      "lithology": 0
+    },
+    "invalid_assay_intervals": 0,
+    "invalid_lithology_intervals": 0,
+    "survey_missing_depth": 0,
+    "assay_missing_au": 1673
+  },
+  "final_au_stats": {
+    "count": 57427,
+    "mean": 0.805007331046372,
+    "min": -0.03,
+    "max": 6194.5
+  },
+  "final_lithology_top10": {
+    "SDST": 7302,
+    "BSED": 5860,
+    "SLST": 4361,
+    "SDDS": 4073,
+    "INTR": 3866,
+    "LMST": 3855,
+    "SLDS": 3076,
+    "BLSS": 2793,
+    "BX": 2678,
+    "BRMD": 2623
+  }
+}

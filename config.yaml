@@ -1,0 +1,25 @@
+paths:
+  collar: /root/autodl-tmp/ai4mine/mt_kare/DhCollarR1.csv
+  survey: /root/autodl-tmp/ai4mine/mt_kare/DhSurveyR1.csv
+  assay: /root/autodl-tmp/ai4mine/mt_kare/DhAssaysR1.csv
+  lithology: /root/autodl-tmp/ai4mine/mt_kare/DhLithologyUNIONLithTypeALL.csv
+
+output:
+  final_csv: /root/autodl-tmp/ai4mine/mt_kare/mtk_pipeline/outputs/final/xyz_au_lithology.csv
+  qa_json: /root/autodl-tmp/ai4mine/mt_kare/mtk_pipeline/outputs/final/qa_report.json
+
+processing:
+  # 轨迹采样步长（米）
+  trace_step_m: 1.0
+  # assay/lithology 先用中点映射跑通流程
+  interval_map_method: midpoint
+
+columns:
+  hole_id: HoleID
+  assay_au: AuPPM
+  lithology: LithType
+
+rules:
+  drop_invalid_intervals: true
+  drop_missing_au: true
+
